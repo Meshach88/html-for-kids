@@ -1,0 +1,11 @@
+section{
+    width: 400px;
+    height: 400px;
+    background-color: aqua;
+    transition: width ease-in-out 1.5s, background-color ease-in-out 1s;
+}
+
+section:hover{
+    width: 500px;
+    background-color: blue;
+}

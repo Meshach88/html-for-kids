@@ -1,0 +1,47 @@
+.relative-box1 {
+    height: 50%;
+    width: 50%;
+    background-color: lightblue;
+    font-size: 16px;
+}
+
+.absolute-box1 {
+    height: 100px;
+    width: 500px;
+    background-color: lightcoral;
+    font-size: 16px;
+
+}
+
+body {
+    font-size: 40px;
+}
+
+.relative-box2 {
+    height: 5rem;
+    width: 20rem;
+    background-color: green;
+    margin-top: 2rem;
+    font-size: 16px;
+}
+
+.absolute-box2 {
+    height: 2cm;
+    width: 20cm;
+    background-color: black;
+    margin-top: 10px;
+    font-size: 16px;
+
+}
+
+.relative-box3 {
+    height: 50vh;
+    width: 50vw;
+    background-color: red;
+}
+
+.absolute-box3 {
+    height: 500mm;
+    width: 500mm;
+    background-color: brown;
+}
